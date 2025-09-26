@@ -1,0 +1,337 @@
+body { font-family: 'Roboto', sans-serif; background:#f7f7f7; }
+.navbar-brand { font-family: 'Playfair Display', serif; font-size:1.25rem; }
+.jumbotron { background: url('assets/images/nen2.png') center/cover no-repeat; color:white; border-radius:8px; }
+.product-img { height:200px; object-fit:cover; }
+footer p { margin: 0; }
+
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background: url('../images/nen2.png') no-repeat center center fixed;
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
+/* Background toàn trang */
+body {
+    font-family: 'Arial', sans-serif;
+    background: url("images/nen1.jpg") no-repeat center center fixed;
+    background-size: cover;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f5f5f0;  /* Nền trắng ngà sang trọng */
+    margin: 0;
+    padding: 0;
+}
+
+/* Banner */
+.banner { 
+    width: 100%;
+    height: 300px; /* bạn có thể chỉnh cao hơn/thấp hơn */
+    background: url("images/nen2.png") no-repeat center center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn {
+    transition: all 0.3s ease-in-out;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    background-color: #0056b3; /* xanh đậm hơn */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+.nav-link {
+    position: relative;
+    transition: color 0.3s;
+}
+
+.nav-link::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    left: 0;
+    bottom: -3px;
+    background-color: #007bff;
+    transition: width 0.3s;
+}
+
+.nav-link:hover {
+    color: #007bff;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+.card {
+    transition: all 0.3s ease-in-out;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.card img {
+    transition: transform 0.4s ease;
+}
+
+.card:hover img {
+    transform: scale(1.1);
+}
+/* Định dạng cho phần đăng nhập */
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 70vh; /* căn giữa theo chiều dọc */
+}
+
+.login-box {
+    background: #ffffffcc; /* trắng trong suốt nhẹ */
+    backdrop-filter: blur(8px);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.2);
+    width: 400px;
+}
+
+.login-box h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #333;
+    font-weight: bold;
+}
+
+.login-box input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.login-box input:focus {
+    border-color: #007bff;
+    outline: none;
+    box-shadow: 0 0 8px rgba(0,123,255,0.3);
+}
+
+.login-box button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    background: linear-gradient(90deg, #007bff, #0056b3);
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-box button:hover {
+    background: linear-gradient(90deg, #0056b3, #004494);
+}
+.register-link {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #555;
+}
+
+.register-link a {
+    color: #007bff;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.register-link a:hover {
+    color: #0056b3;
+    text-decoration: underline;
+}
+/* Định dạng chung cho navbar */
+.navbar a {
+    font-family: 'Playfair Display', serif; /* Font sang trọng */
+    font-size: 16px;
+    font-weight: 600;
+    color: #5A3E2B; /* Nâu gỗ */
+    text-decoration: none;
+    margin: 0 15px;
+    transition: all 0.3s ease;
+}
+
+/* Khi hover */
+.navbar a:hover {
+    color: #C19A6B; /* Vàng đồng */
+    text-decoration: underline;
+}
+
+/* Logo chữ KINSHOP */
+.navbar-brand {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    color: #2C2C2C;
+}
+/* Phần tiêu đề trang chính */
+.hero-text {
+    text-align: center;            /* Căn giữa */
+    font-family: 'Playfair Display', serif;
+    margin-top: 40px;              /* Thu nhỏ khoảng cách với navbar */
+    margin-bottom: 20px;
+    padding: 20px 10px;
+}
+
+/* Tiêu đề chính */
+.hero-text h1 {
+    font-size: 36px;
+    font-weight: 700;
+    color: #2C2C2C;               /* Xám đậm sang trọng */
+    margin-bottom: 10px;
+}
+
+/* Mô tả phụ */
+.hero-text p {
+    font-size: 18px;
+    color: #5A3E2B;               /* Nâu gỗ */
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+}
+.banner {
+    width: 100%;
+    height: auto; /* auto thay vì cố định */
+    min-height: 120px; /* giữ chút chiều cao */
+    background: url("images/nen2.png") no-repeat center center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-text {
+    margin-top: 0 !important;
+    padding-top: 10px;
+}
+.section-title {
+    text-align: center;               /* căn giữa */
+    font-family: 'Playfair Display', serif;  /* font sang trọng */
+    font-size: 2.2rem;                /* chữ lớn */
+    font-weight: bold;
+    margin: 40px 0 20px;              /* khoảng cách trên dưới */
+    color: #4b3832;                   /* màu nâu trầm (hợp nội thất) */
+    letter-spacing: 2px;              /* giãn chữ nhẹ */
+    text-transform: uppercase;        /* viết hoa toàn bộ */
+    position: relative;
+}
+
+/* tạo hiệu ứng gạch dưới nhẹ */
+.section-title::after {
+    content: "";
+    width: 80px;
+    height: 3px;
+    background: #c9a66b;   /* màu vàng đồng sang trọng */
+    display: block;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+.about-section {
+    text-align: center;
+    margin: 40px auto;
+    max-width: 1000px;
+    padding: 20px;
+}
+
+.about-section h2 {
+    font-family: 'Playfair Display', serif;
+    color: #4b3832;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.about-section p {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    color: #5A3E2B;
+    margin-bottom: 20px;
+}
+
+.video-container {
+    margin-top: 15px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.25);
+}
+.card-title {
+    font-family: 'Playfair Display', serif; /* hoặc font khác */
+    font-size: 1.2rem;  /* chỉnh kích thước chữ */
+    font-weight: 600;   /* chữ đậm vừa */
+    color: #3c1a1a;        /* màu chữ */
+}
+
+.product-card {
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  padding: 15px;
+  border-radius: 12px;
+  transition: 0.3s ease;
+  background: #fff;
+}
+
+.product-card h5 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #34495e;
+  margin: 12px 0 8px;
+}
+
+.product-card p {
+  font-size: 16px;
+  color: #7f8c8d;
+  margin-bottom: 12px;
+}
+.product-detail {
+  font-family: 'Poppins', sans-serif;
+  max-width: 900px;
+  margin: 40px auto;
+  background: #fff;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.product-detail h2 {
+  font-size: 28px;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.product-detail p {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 15px;
+  text-align: justify;
+}
+
+.product-detail .price {
+  font-size: 22px;
+  font-weight: 600;
+  color: #e67e22;
+  margin: 20px 0;
+  text-align: center;
+}
