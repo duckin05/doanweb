@@ -4,8 +4,9 @@ require 'config.php';
 include 'includes/header.php';
 
 // Fetch latest products
-$stmt = $pdo->query('SELECT p.id, p.name, p.price, p.image, c.name AS category FROM products p LEFT JOIN categories c ON p.category_id=c.id ORDER BY p.id DESC LIMIT 12');
-$products = $stmt->fetchAll(PDO::FETCH_ASSOC);
+ $stmt = $pdo->query('SELECT p.id, p.name, p.price, p.image, c.name AS category FROM products p LEFT JOIN categories c ON p.category_id=c.id ORDER BY p.id DESC LIMIT 12');
+ $products = $stmt->fetchAll(PDO::FETCH_ASSOC);
+
 ?>
 <body>
     <!-- Banner -->
@@ -56,4 +57,6 @@ $products = $stmt->fetchAll(PDO::FETCH_ASSOC);
     <?php endforeach; ?>
   </div>
 </div>
+<script src="assets/js/script.js"></script>
+
 <?php include 'includes/footer.php'; ?>

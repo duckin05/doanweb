@@ -23,7 +23,7 @@ body {
 }
 body {
     font-family: 'Arial', sans-serif;
-    background-color: #f5f5f0;  /* Nền trắng ngà sang trọng */
+    background-color: #ececd4;  /* Nền trắng ngà sang trọng */
     margin: 0;
     padding: 0;
 }
@@ -335,3 +335,57 @@ body {
   margin: 20px 0;
   text-align: center;
 }
+.auth-card {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+  color: #fff;
+}
+.auth-card h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+}
+body {
+  background: linear-gradient(rgba(247, 242, 243, 0.5), rgba(243, 238, 238, 0.5)),
+              url('assets/images/logologin1.jpg') center/cover no-repeat;
+}
+.btn-primary {
+  background: linear-gradient(45deg, #ff6f61, #d84315);
+  border: none;
+  transition: 0.3s;
+}
+.btn-primary:hover {
+  transform: scale(1.05);
+  background: linear-gradient(45deg, #d84315, #ff6f61);
+}
+.form-control:focus {
+  border-color: #ff6f61;
+  box-shadow: 0 0 8px rgba(255,111,97,0.6);
+}
+.music-btn {
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  background: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 45px;
+  height: 45px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 4px 8px rgba(221, 217, 217, 0.2);
+  cursor: pointer;
+  z-index: 9999;
+  transition: background 0.3s;
+}
+.music-btn:hover {
+  background: #f0f0f0;
+}
+.music-btn i {
+  font-size: 20px;
+  color: #946a6a;
+}
+

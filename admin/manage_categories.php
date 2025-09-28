@@ -8,6 +8,7 @@ if ($_SERVER['REQUEST_METHOD']==='POST' && isset($_POST['add'])) {
 }
 $cats = $pdo->query('SELECT * FROM categories')->fetchAll();
 ?>
+
 <div class="container mt-4">
   <h2>Quản lý danh mục</h2>
   <form method="post" class="mb-3"><input name="name" class="form-control w-50 d-inline-block" placeholder="Tên danh mục"><button name="add" class="btn btn-primary ms-2">Thêm</button></form>

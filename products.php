@@ -4,9 +4,9 @@ require 'config.php';
 include 'includes/header.php';
 // pagination simple
 $page = max(1, intval($_GET['page'] ?? 1));
-$per = 12;
+$per = 40;
 $start = ($page-1)*$per;
-$stmt = $pdo->prepare('SELECT p.id, p.name, p.price, p.image, c.name AS category FROM products p LEFT JOIN categories c ON p.category_id=c.id LIMIT :start,:per');
+$stmt = $pdo->prepare('SELECT p.id, p.name, p.price, p.image, c.name AS category FROM products p LEFT JOIN categories c ON p.category_id=c.id LIMIT  :start,:per');
 $stmt->bindValue(':start', $start, PDO::PARAM_INT);
 $stmt->bindValue(':per', $per, PDO::PARAM_INT);
 $stmt->execute();

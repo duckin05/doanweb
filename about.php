@@ -18,7 +18,7 @@
         </div>
         <div class="video-container">
         <video controls width="50%" height="200">
-            <source src="videos/24s.mp4" type="video/mp4">
+            <source src="assets/videos/24s.mp4" type="video/mp4">
             Trình duyệt của bạn không hỗ trợ video.
         </video>
     </div>
